@@ -1,2 +1,4 @@
-# archaeal-corrinoids
-This is a repository for additional data and code used for my paper on corrinoids in archaea
+# Overview
+This is the github repository for [insert link to paper].
+
+# Contents
